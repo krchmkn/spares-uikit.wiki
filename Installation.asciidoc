@@ -1,0 +1,11 @@
+At first clone or download repo and install dependencies
+
+```sh
+npm install
+```
+
+Then you can run examples
+
+```sh
+npm start
+```
