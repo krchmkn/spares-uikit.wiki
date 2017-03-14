@@ -1,1 +1,1 @@
-Spares uikit 2017 Dmitri Korchemkin
+2017 Spares uikit
