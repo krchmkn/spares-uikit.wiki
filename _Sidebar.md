@@ -1,4 +1,8 @@
-# Components
+## Spares uikit
+
+-[Homepage](https://github.com/korchemkin/spares/wiki/homepage)
+
+## Components
 
 - [Block](https://github.com/korchemkin/spares/wiki/block)
 - [Header](https://github.com/korchemkin/spares/wiki/header)
@@ -7,3 +11,6 @@
 - [Button](https://github.com/korchemkin/spares/wiki/button)
 - [ButtonsTwins](https://github.com/korchemkin/spares/wiki/buttonstwins)
 
+## License
+
+- [MIT](https://github.com/korchemkin/spares/wiki/License)
