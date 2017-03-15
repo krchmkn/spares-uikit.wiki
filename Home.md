@@ -14,4 +14,4 @@ React.js uikit components
 
 4. Run `npm start` and see examples [http://localhost:3000/](http://localhost:3000/)
 
-5. I hope you will like it
+5. I hope you will like it.
