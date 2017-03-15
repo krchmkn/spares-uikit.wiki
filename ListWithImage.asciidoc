@@ -10,6 +10,25 @@ import ReactDOM from 'react-dom';
 // import Spares uikit ListWithImage
 import ListWithImage from './list_with_image/ListWithImage';
 
+const listWithImageItems = [
+  {
+    name: 'Item1',
+    pageLink: '/pagelink',
+    image: 'image href',
+    description: 'Lorem ipsum1',
+    label1: 'text1',
+    label2: 'text2'
+  },
+  {
+    name: 'Item2',
+    pageLink: '/pagelink',
+    image: 'image href',
+    description: 'Lorem ipsum2',
+    label1: 'text3',
+    label2: 'text4'
+  }
+];
+
 ReactDOM.render(
   <div>
 
