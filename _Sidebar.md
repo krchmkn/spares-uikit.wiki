@@ -13,6 +13,7 @@
 - [Checkbox](https://github.com/korchemkin/spares/wiki/Checkbox)
 - [Dropdown](https://github.com/korchemkin/spares/wiki/Dropdown)
 - [InputField](https://github.com/korchemkin/spares/wiki/InputField)
+- [List](https://github.com/korchemkin/spares/wiki/List)
 
 
 ## License
