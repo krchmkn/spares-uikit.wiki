@@ -1,0 +1,36 @@
+## Usage
+
+```jsx
+
+// example index.js
+
+import React from 'react';
+import ReactDOM from 'react-dom';
+
+// import Spares uikit Modal
+import  from './modal/Modal';
+
+ReactDOM.render(
+  <div>
+
+    <Modal header="Modal" buttonText="openModal">
+      <div>
+        <p>Modal</p>
+      </div>
+    </Modal>
+
+  </div>
+, document.getElementById('root'));
+
+```
+
+## PropTypes
+
+```jsx
+
+Modal.propTypes = {
+  header: React.PropTypes.string.isRequired,
+  buttonText: React.PropTypes.string.isRequired
+}
+
+```
