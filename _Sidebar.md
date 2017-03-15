@@ -19,6 +19,7 @@
 - [Nav](https://github.com/korchemkin/spares/wiki/Nav)
 - [Radio](https://github.com/korchemkin/spares/wiki/Radio)
 - [SelectField](https://github.com/korchemkin/spares/wiki/SelectField)
+- [Table](https://github.com/korchemkin/spares/wiki/Table)
 
 ## License
 
