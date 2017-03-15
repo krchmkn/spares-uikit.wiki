@@ -8,7 +8,7 @@ React.js uikit components
 
 1. Clone or download [Spares](https://github.com/korchemkin/spares) repository.
 
-2. Install dependencies `npm install`
+2. Install devDependencies `npm install`
 
 3. Follow component usage instructions from [wiki](https://github.com/korchemkin/spares/wiki).
 
