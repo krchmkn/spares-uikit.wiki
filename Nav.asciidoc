@@ -1,0 +1,42 @@
+## Usage
+
+```jsx
+
+// example index.js
+
+import React from 'react';
+import ReactDOM from 'react-dom';
+
+// import Spares uikit Nav
+import Nav from './nav/Nav';
+
+ReactDOM.render(
+  <div>
+
+
+
+  </div>
+, document.getElementById('root'));
+
+```
+
+## PropTypes
+
+```jsx
+
+Nav.propTypes = {
+  items: React.PropTypes.arrayOf(
+    React.PropTypes.shape({
+      link: React.PropTypes.string,
+      text: React.PropTypes.string.isRequired,
+      submenu: React.PropTypes.arrayOf(
+          React.PropTypes.shape({
+            link: React.PropTypes.string.isRequired,
+            text: React.PropTypes.string.isRequired
+          })
+      )
+    })
+  )
+};
+
+```
