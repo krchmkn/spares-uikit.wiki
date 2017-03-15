@@ -1,0 +1,42 @@
+## Usage
+
+```jsx
+
+// example index.js
+
+import React from 'react';
+import ReactDOM from 'react-dom';
+
+// import Spares uikit Dropdown
+import  from './dropdown/Dropdown';
+
+ReactDOM.render(
+  <div>
+
+      <Dropdown items={[
+        {text: 'item 1', onclick: testFunc.bind(null, 'item 1')},
+        {text: 'item 2', onclick: testFunc.bind(null, 'item 2')},
+        {text: 'item 3', onclick: testFunc.bind(null, 'item 3')}]}>
+          <Button icon="dropdown">Click me</Button>
+      </Dropdown>
+
+  </div>
+, document.getElementById('root'));
+
+```
+
+## PropTypes
+
+```jsx
+
+Dropdown.propTypes = {
+  children: React.PropTypes.element.isRequired,
+  items: React.PropTypes.arrayOf(
+    React.PropTypes.shape({
+      text: React.PropTypes.string,
+      onclick: React.PropTypes.func
+    })
+  )
+};
+
+```
