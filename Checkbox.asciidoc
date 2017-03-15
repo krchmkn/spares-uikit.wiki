@@ -1,0 +1,45 @@
+## Usage
+
+```jsx
+
+// example index.js
+
+import React from 'react';
+import ReactDOM from 'react-dom';
+
+// import Spares uikit Checkbox
+import Checkbox from './checkbox/Checkbox';
+
+ReactDOM.render(
+  <div>
+
+        <Checkbox items={listItems}
+              template={{
+                name: 'checkbox',
+                keysInItems: {
+                  value: 'name',
+                  text: 'address'
+                }
+              }} />
+
+  </div>
+, document.getElementById('root'));
+
+```
+
+## PropTypes
+
+```jsx
+
+Checkbox.propTypes = {
+  items: React.PropTypes.arrayOf(React.PropTypes.object).isRequired,
+  template: React.PropTypes.shape({
+    name: React.PropTypes.string.isRequired,
+    keysInItems:  React.PropTypes.shape({
+      value: React.PropTypes.string.isRequired, // key in items
+      text: React.PropTypes.string.isRequired // key in items
+    })
+  })
+};
+
+```
