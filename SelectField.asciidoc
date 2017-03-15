@@ -1,0 +1,47 @@
+## Usage
+
+```jsx
+
+// example index.js
+
+import React from 'react';
+import ReactDOM from 'react-dom';
+
+// import Spares uikit SelectField
+import SelectField from './select_field/SelectField';
+
+ReactDOM.render(
+  <div>
+
+    <SelectField
+        label="Select"
+        name="select_name"
+        onchange={testFunc.bind(null, 'select1')}
+        items={[
+          {value: 'value1', text: 'value 1'},
+          {value: 2, text: 2},
+          {value: 'value3', text: 'value 3'}
+        ]} />
+
+  </div>
+, document.getElementById('root'));
+
+```
+
+## PropTypes
+
+```jsx
+
+SelectField.propTypes = {
+  items: React.PropTypes.arrayOf(
+    React.PropTypes.shape({
+      value: React.PropTypes.any.isRequired,
+      text: React.PropTypes.any.isRequired
+    })
+  ),
+  label: React.PropTypes.string.isRequired,
+  onchange: React.PropTypes.func.isRequired,
+  name: React.PropTypes.string.isRequired
+};
+
+```
