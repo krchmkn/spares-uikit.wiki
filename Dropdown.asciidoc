@@ -10,6 +10,10 @@ import ReactDOM from 'react-dom';
 // import Spares uikit Dropdown
 import Dropdown from './dropdown/Dropdown';
 
+const testFunc = function (name) {
+  console.log(name);
+};
+
 ReactDOM.render(
   <div>
 
