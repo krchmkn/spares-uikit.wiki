@@ -6,10 +6,12 @@ React.js uikit components
 
 ## Installation
 
-1. For easy installation create you app with [create-react-app](https://github.com/facebookincubator/create-react-app) 
+1. Clone or download [Spares](https://github.com/korchemkin/spares) repository.
 
-2. Add necessary components from [Spares](https://github.com/korchemkin/spares) repository in `YOUR_APP_DIR/src/`
+2. Install dependencies `npm install`
 
 3. Follow component usage instructions from [wiki](https://github.com/korchemkin/spares/wiki).
 
-4. I hope you will like it
+4. Run `npm start` and see examples [http://localhost:3000/](http://localhost:3000/)
+
+5. I hope you will like it
