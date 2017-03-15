@@ -16,7 +16,7 @@
 - [List](https://github.com/korchemkin/spares/wiki/List)
 - [ListWithImage](https://github.com/korchemkin/spares/wiki/ListWithImage)
 - [Modal](https://github.com/korchemkin/spares/wiki/Modal)
-
+- [Nav](https://github.com/korchemkin/spares/wiki/Nav)
 
 ## License
 
