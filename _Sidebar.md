@@ -9,12 +9,8 @@
 - [Paragraph](https://github.com/korchemkin/spares/wiki/paragraph)
 - [Card](https://github.com/korchemkin/spares/wiki/card)
 
----
-
 - [Button](https://github.com/korchemkin/spares/wiki/button)
 - [ButtonsTwins](https://github.com/korchemkin/spares/wiki/buttonstwins)
-
----
 
 - [InputField](https://github.com/korchemkin/spares/wiki/InputField)
 - [SelectField](https://github.com/korchemkin/spares/wiki/SelectField)
@@ -22,24 +18,14 @@
 - [Checkbox](https://github.com/korchemkin/spares/wiki/Checkbox)
 - [Radio](https://github.com/korchemkin/spares/wiki/Radio)
 
----
-
 - [Dropdown](https://github.com/korchemkin/spares/wiki/Dropdown)
-
----
 
 - [List](https://github.com/korchemkin/spares/wiki/List)
 - [ListWithImage](https://github.com/korchemkin/spares/wiki/ListWithImage)
 
----
-
 - [Modal](https://github.com/korchemkin/spares/wiki/Modal)
 
----
-
 - [Nav](https://github.com/korchemkin/spares/wiki/Nav)
-
----
 
 - [Table](https://github.com/korchemkin/spares/wiki/Table)
 
