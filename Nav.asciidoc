@@ -13,7 +13,22 @@ import Nav from './nav/Nav';
 ReactDOM.render(
   <div>
 
-
+    <Nav items={[
+      {text: 'page 1', submenu: [
+        {link: '/subpage', text: 'subpage'},
+        {link: '/subpage', text: 'subpage'},
+        {link: '/subpage', text: 'subpage'},
+        {link: '/subpage', text: 'subpage'}
+      ]},
+      {text: 'page 2', submenu: [
+        {link: '/subpage', text: 'subpage'},
+        {link: '/subpage', text: 'subpage'}
+      ]},
+      {link: '/page', text: 'page 3'},
+      {link: '/page', text: 'page 4'},
+      {link: '/page', text: 'page 5'},
+      {link: '/page', text: 'page 6'}
+    ]}/>
 
   </div>
 , document.getElementById('root'));
