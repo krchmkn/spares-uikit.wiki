@@ -10,6 +10,7 @@
 - [Card](https://github.com/korchemkin/spares/wiki/card)
 - [Button](https://github.com/korchemkin/spares/wiki/button)
 - [ButtonsTwins](https://github.com/korchemkin/spares/wiki/buttonstwins)
+- [Checkbox](https://github.com/korchemkin/spares/wiki/Checkbox)
 
 ## License
 
