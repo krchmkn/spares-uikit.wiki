@@ -15,7 +15,11 @@ ReactDOM.render(
 
     <Table head={[
             [
-              [{text: ''}], [{text: 'Traffic'}], [{text: 'Indicators'}], [{text: 'Conversion'}], [{text: 'Finance'}]
+              [{text: ''}], 
+              [{text: 'Traffic'}], 
+              [{text: 'Indicators'}], 
+              [{text: 'Conversion'}], 
+              [{text: 'Finance'}]
             ],
             [
               [{text: 'Date'}],
