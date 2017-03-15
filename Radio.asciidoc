@@ -13,7 +13,14 @@ import Radio from './radio/Radio';
 ReactDOM.render(
   <div>
 
-
+    <Radio items={listItems}
+          template={{
+            name: 'test',
+            keysInItems: {
+              value: 'name',
+              text: 'address'
+            }
+          }} />
 
   </div>
 , document.getElementById('root'));
