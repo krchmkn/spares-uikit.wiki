@@ -32,17 +32,11 @@ ReactDOM.render(
 
 ## Button with icon
 
+For use `<Button icon="" />` you need plug in icon font to index.html. In example used [ionicons](http://ionicons.com/), you can use any other.
+
 ```jsx
 
-  <Button icon="edit">Edit</Button>
-
-  <Button icon="refresh">Refresh</Button>
-
-  <Button icon="menu">Menu</Button>
-
-  <Button icon="dropdown" color="primary">Dropdown</Button>
-
-  <Button icon="remove" color="danger">Remove</Button>
+  <Button icon="icon ion-loop" color="primary">Dropdown</Button>
 
 ```
 
