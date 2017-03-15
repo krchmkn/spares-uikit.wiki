@@ -1,0 +1,35 @@
+## Usage
+
+```jsx
+
+// example index.js
+
+import React from 'react';
+import ReactDOM from 'react-dom';
+
+// import Spares uikit InputField
+import  from './input_field/InputField';
+
+ReactDOM.render(
+  <div>
+
+
+
+  </div>
+, document.getElementById('root'));
+
+```
+
+## PropTypes
+
+```jsx
+
+InputField.propTypes = {
+  label: React.PropTypes.string.isRequired,
+  name: React.PropTypes.string.isRequired,
+  pattern: React.PropTypes.any.isRequired,
+  message: React.PropTypes.string.isRequired,
+  placeholder: React.PropTypes.string,
+}
+
+```
