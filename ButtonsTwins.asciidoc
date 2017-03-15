@@ -10,6 +10,10 @@ import ReactDOM from 'react-dom';
 // import Spares uikit ButtonsTwins
 import ButtonsTwins from './buttons_twins/ButtonsTwins';
 
+const testFunc = function (name) {
+  console.log(name);
+};
+
 ReactDOM.render(
   <div>
 
