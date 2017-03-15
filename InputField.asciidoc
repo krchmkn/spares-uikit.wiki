@@ -13,7 +13,12 @@ import  from './input_field/InputField';
 ReactDOM.render(
   <div>
 
-
+    <InputField
+          label="Input field"
+          name="name"
+          placeholder="input digits"
+          pattern={/^\d+$/}
+          message="Only digits" />
 
   </div>
 , document.getElementById('root'));
