@@ -12,6 +12,7 @@
 - [ButtonsTwins](https://github.com/korchemkin/spares/wiki/buttonstwins)
 - [Checkbox](https://github.com/korchemkin/spares/wiki/Checkbox)
 - [Dropdown](https://github.com/korchemkin/spares/wiki/Dropdown)
+- [InputField](https://github.com/korchemkin/spares/wiki/InputField)
 
 
 ## License
