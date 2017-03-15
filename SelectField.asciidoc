@@ -10,6 +10,10 @@ import ReactDOM from 'react-dom';
 // import Spares uikit SelectField
 import SelectField from './select_field/SelectField';
 
+const testFunc = function (name) {
+  console.log(name);
+};
+
 ReactDOM.render(
   <div>
 
