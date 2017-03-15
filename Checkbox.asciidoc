@@ -13,14 +13,14 @@ import Checkbox from './checkbox/Checkbox';
 ReactDOM.render(
   <div>
 
-        <Checkbox items={listItems}
-              template={{
-                name: 'checkbox',
-                keysInItems: {
-                  value: 'name',
-                  text: 'address'
-                }
-              }} />
+    <Checkbox items={listItems}
+          template={{
+            name: 'checkbox',
+            keysInItems: {
+              value: 'name',
+              text: 'address'
+            }
+          }} />
 
   </div>
 , document.getElementById('root'));
