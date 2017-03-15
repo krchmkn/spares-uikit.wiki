@@ -1,6 +1,6 @@
 ## Spares uikit
 
-- [Homepage](https://github.com/korchemkin/spares/wiki/home)
+- [Installation](https://github.com/korchemkin/spares/wiki/home)
 
 ## Components
 
