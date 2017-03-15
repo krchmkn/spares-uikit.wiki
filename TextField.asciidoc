@@ -1,0 +1,40 @@
+## Usage
+
+```jsx
+
+// example index.js
+
+import React from 'react';
+import ReactDOM from 'react-dom';
+
+// import Spares uikit TextField
+import TextField from './text_field/TextField';
+
+ReactDOM.render(
+  <div>
+
+    <TextField
+        label="Enter text"
+        name="name"
+        placeholder="Enter 150 characters"
+        char_count={150}
+        message="Enter 150 characters" />
+
+  </div>
+, document.getElementById('root'));
+
+```
+
+## PropTypes
+
+```jsx
+
+TextField.propTypes = {
+  label: React.PropTypes.string.isRequired,
+  name: React.PropTypes.string.isRequired,
+  char_count: React.PropTypes.number,
+  message: React.PropTypes.string,
+  placeholder: React.PropTypes.string,
+}
+
+```
