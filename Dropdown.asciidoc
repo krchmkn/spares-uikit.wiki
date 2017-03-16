@@ -29,7 +29,7 @@ ReactDOM.render(
 
 ```
 
-For use <Dropdown icon="" /> you need plug in icon font to index.html. In example used ionicons, you can use any other.
+For use `<Dropdown icon="" />` you need plug in icon font to index.html. In example used ionicons, you can use any other.
 
 ## PropTypes
 
