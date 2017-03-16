@@ -8,7 +8,7 @@ import React from 'react';
 import ReactDOM from 'react-dom';
 
 // import Spares uikit Button
-import Button from './button/Button';
+import { Button } from 'spares-uikit';
 
 const testFunc = function (name) {
   console.log(name);
