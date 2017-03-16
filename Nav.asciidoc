@@ -28,7 +28,8 @@ ReactDOM.render(
       {link: '/page', text: 'page 4'},
       {link: '/page', text: 'page 5'},
       {link: '/page', text: 'page 6'}
-    ]} dropdownIcon="icon ion-android-arrow-dropdown"/>
+    ]} 
+    dropdownIcon="icon ion-android-arrow-dropdown"/>
 
   </div>
 , document.getElementById('root'));
@@ -52,10 +53,10 @@ Nav.propTypes = {
             link: React.PropTypes.string.isRequired,
             text: React.PropTypes.string.isRequired
           })
-      ),
-      dropdownIcon: React.PropTypes.string
+      )
     })
-  )
+  ),
+  dropdownIcon: React.PropTypes.string
 };
 
 ```
