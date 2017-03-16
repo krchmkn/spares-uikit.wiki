@@ -26,7 +26,7 @@ ReactDOM.render(
 
 ```
 
-For use <Modal closeIcon="" /> you need plug in icon font to index.html. In example used ionicons, you can use any other.
+For use `<Modal closeIcon="" />` you need plug in icon font to index.html. In example used ionicons, you can use any other.
 
 ## PropTypes
 
