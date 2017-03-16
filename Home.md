@@ -10,4 +10,4 @@ React.js uikit components
 
 ### Current version 
 
-1.0.1
+1.0.2
