@@ -8,7 +8,7 @@ import React from 'react';
 import ReactDOM from 'react-dom';
 
 // import Spares uikit Block
-import Card from './card/Card';
+import { Card } from 'spares-uikit';
 
 ReactDOM.render(
   <div>
