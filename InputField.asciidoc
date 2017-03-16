@@ -8,7 +8,7 @@ import React from 'react';
 import ReactDOM from 'react-dom';
 
 // import Spares uikit InputField
-import InputField from './input_field/InputField';
+import { InputField } from 'spares-uikit';
 
 ReactDOM.render(
   <div>

@@ -8,7 +8,7 @@ import React from 'react';
 import ReactDOM from 'react-dom';
 
 // import Spares uikit ListWithImage
-import ListWithImage from './list_with_image/ListWithImage';
+import { ListWithImage } from 'spares-uikit';
 
 const listWithImageItems = [
   {

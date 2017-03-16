@@ -8,7 +8,7 @@ import React from 'react';
 import ReactDOM from 'react-dom';
 
 // import Spares uikit List
-import List from './list/List';
+import { List } from 'spares-uikit';
 
 const listItems = [
   {

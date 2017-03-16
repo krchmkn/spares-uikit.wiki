@@ -8,7 +8,7 @@ import React from 'react';
 import ReactDOM from 'react-dom';
 
 // import Spares uikit Nav
-import Nav from './nav/Nav';
+import { Nav } from 'spares-uikit';
 
 ReactDOM.render(
   <div>

@@ -8,7 +8,7 @@ import React from 'react';
 import ReactDOM from 'react-dom';
 
 // import Spares uikit Table
-import Table from './table/Table';
+import { Table } from 'spares-uikit';
 
 const tableItems = [{
     'client_unique':null,
