@@ -13,7 +13,9 @@ import Modal from './modal/Modal';
 ReactDOM.render(
   <div>
 
-    <Modal header="Modal" buttonText="openModal">
+    <Modal header="Modal" 
+            buttonText="Оpen мodal"
+            closeIcon="icon ion-close">
       <div>
         <p>Modal</p>
       </div>
@@ -24,13 +26,16 @@ ReactDOM.render(
 
 ```
 
+For use <Modal closeIcon="" /> you need plug in icon font to index.html. In example used ionicons, you can use any other.
+
 ## PropTypes
 
 ```jsx
 
 Modal.propTypes = {
   header: React.PropTypes.string.isRequired,
-  buttonText: React.PropTypes.string.isRequired
+  buttonText: React.PropTypes.string.isRequired,
+  closeIcon: React.PropTypes.string
 }
 
 ```
