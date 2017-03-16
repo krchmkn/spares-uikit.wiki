@@ -35,7 +35,7 @@ ReactDOM.render(
 
 ```
 
-For use <Nav dropdownIcon="" /> you need plug in icon font to index.html. In example used ionicons, you can use any other.
+For use `<Nav dropdownIcon="" />` you need plug in icon font to index.html. In example used ionicons, you can use any other.
 
 
 ## PropTypes
