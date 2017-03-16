@@ -36,7 +36,7 @@ For use `<Button icon="" />` you need plug in icon font to index.html. In exampl
 
 ```jsx
 
-  <Button icon="icon ion-loop" color="primary">Dropdown</Button>
+  <Button icon="icon ion-loop" color="primary">Refresh</Button>
 
 ```
 
