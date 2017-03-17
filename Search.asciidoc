@@ -1,5 +1,7 @@
 ## Usage
 
+For use <Search buttonIcon="" /> you need plug in icon font to index.html. In example used ionicons, you can use any other.
+
 ```jsx
 
 // example index.js
