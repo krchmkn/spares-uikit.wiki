@@ -1,0 +1,49 @@
+## Usage
+
+For use `<Accordion icons="" />` you need plug in icon font to index.html. In example used http://ionicons.com/[ionicons], you can use any other.
+
+```jsx
+
+// example index.js
+
+import React from 'react';
+import ReactDOM from 'react-dom';
+
+// import Spares uikit Accordion
+import { Accordion } from 'spares-uikit';
+
+ReactDOM.render(
+  <div>
+
+    <Accordion items={listItems}
+                template={{
+                  header: 'name',
+                  body: 'description'
+                }}
+                icons={{
+                  open: 'icon ion-ios-minus-outline',
+                  close: 'icon ion-ios-plus-outline'
+                }} />
+
+  </div>
+, document.getElementById('root'));
+
+```
+
+## PropTypes
+
+```jsx
+
+Accordion.propTypes = {
+  items: React.PropTypes.arrayOf(React.PropTypes.object).isRequired,
+  template: React.PropTypes.shape({
+    header: React.PropTypes.string.isRequired, // key in items
+    body: React.PropTypes.string.isRequired // key in items
+  }),
+  icons:  React.PropTypes.shape({
+    open: React.PropTypes.string,
+    close: React.PropTypes.string
+  })
+}
+
+```
