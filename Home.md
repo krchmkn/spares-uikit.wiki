@@ -14,4 +14,4 @@ React.js uikit components
 
 ### Release notes
 
-[What's new in 1.1.0](https://github.com/korchemkin/spares-uikit/releases/tag/1.1.0)
+[See what's new in 1.1.0](https://github.com/korchemkin/spares-uikit/releases/tag/1.1.0)
