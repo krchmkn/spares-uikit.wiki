@@ -12,6 +12,18 @@ import ReactDOM from 'react-dom';
 // import Spares uikit Accordion
 import { Accordion } from 'spares-uikit';
 
+const listItems = [{
+    id: 1,
+    name: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit',
+    description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
+    address: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit'
+  }, {
+    id: 2,
+    name: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit',
+    description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
+    address: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit'
+}];
+
 ReactDOM.render(
   <div>
 
