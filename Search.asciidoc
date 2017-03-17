@@ -27,7 +27,7 @@ ReactDOM.render(
 
 ## PropTypes
 
-```javascript
+```jsx
 
 Search.propTypes = {
   placeholder: React.PropTypes.string.isRequired,
