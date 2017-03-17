@@ -1,3 +1,7 @@
+## Demo
+
+https://korchemkin.github.io/spares-uikit/build/#Accordion[View]
+
 ## Usage
 
 For use `<Accordion icons="" />` you need plug in icon font to index.html. In example used http://ionicons.com/[ionicons], you can use any other.
