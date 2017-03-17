@@ -1,6 +1,6 @@
 ## Demo
 
-https://korchemkin.github.io/spares-uikit/build/#SelectField[View]
+https://korchemkin.github.io/spares-uikit/build/#TextField[View]
 
 ## Usage
 
