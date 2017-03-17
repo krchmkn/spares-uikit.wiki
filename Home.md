@@ -10,4 +10,4 @@ React.js uikit components
 
 ### Current version 
 
-![released 1.0.2](https://img.shields.io/badge/released-1.0.2-blue.svg)
+![released 1.1.0](https://img.shields.io/badge/released-1.1.0-blue.svg)
