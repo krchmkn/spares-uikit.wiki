@@ -1,0 +1,35 @@
+## Usage
+
+```jsx
+
+// example index.js
+
+import React from 'react';
+import ReactDOM from 'react-dom';
+
+// import Spares uikit Search
+import { Search } from 'spares-uikit';
+
+ReactDOM.render(
+  <div>
+
+    <form onSubmit={() => alert('Search submit')}>
+      <Search placeholder="Search"
+              buttonIcon="icon ion-search" />
+    </form>
+
+  </div>
+, document.getElementById('root'));
+
+```
+
+## PropTypes
+
+```javascript
+
+Search.propTypes = {
+  placeholder: React.PropTypes.string.isRequired,
+  buttonIcon: React.PropTypes.string.isRequired
+}
+
+```
