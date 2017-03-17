@@ -1,6 +1,6 @@
 ## Usage
 
-For use `<Search buttonIcon="" />` you need plug in icon font to index.html. In example used ionicons, you can use any other.
+For use `<Search buttonIcon="" />` you need plug in icon font to index.html. In example used http://ionicons.com/[ionicons], you can use any other.
 
 ```jsx
 
