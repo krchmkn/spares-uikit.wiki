@@ -1,3 +1,7 @@
+## Demo
+
+https://korchemkin.github.io/spares-uikit/build/#InputField[View]
+
 ## Usage
 
 ```jsx
