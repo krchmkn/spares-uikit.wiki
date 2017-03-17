@@ -1,8 +1,6 @@
-# Spares-uikit
+![spares-uikit](https://cdn.rawgit.com/korchemkin/spares-uikit/17dc1653/logo/spares-uikit-logo.svg)
 
-### About
-
-React.js uikit components
+[React](https://facebook.github.io/react/) uikit components with responsive design.
 
 ### Installation
 
