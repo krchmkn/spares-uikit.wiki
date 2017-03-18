@@ -17,10 +17,11 @@
 - [TextField](https://github.com/korchemkin/spares/wiki/TextField)
 - [Checkbox](https://github.com/korchemkin/spares/wiki/Checkbox)
 - [Radio](https://github.com/korchemkin/spares/wiki/Radio)
-- [Search](https://github.com/korchemkin/spares-uikit/wiki/Search)<sup>New</sup>
+- [Search](https://github.com/korchemkin/spares-uikit/wiki/Search)
+- [Form](https://github.com/korchemkin/spares/wiki/Form)
 
 - [Dropdown](https://github.com/korchemkin/spares/wiki/Dropdown)
-- [Accordion](https://github.com/korchemkin/spares-uikit/wiki/Accordion)<sup>New</sup>
+- [Accordion](https://github.com/korchemkin/spares-uikit/wiki/Accordion)
 
 - [List](https://github.com/korchemkin/spares/wiki/List)
 - [ListWithImage](https://github.com/korchemkin/spares/wiki/ListWithImage)
