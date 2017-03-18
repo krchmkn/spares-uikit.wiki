@@ -8,7 +8,7 @@
 
 ### Current version 
 
-![released 1.1.0](https://img.shields.io/badge/released-1.1.0-blue.svg)
+![released 1.1.1](https://img.shields.io/badge/released-1.1.1-blue.svg)
 
 ### Release notes
 
