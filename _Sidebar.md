@@ -12,11 +12,11 @@
 - [Button](https://github.com/korchemkin/spares/wiki/button)
 - [ButtonsTwins](https://github.com/korchemkin/spares/wiki/buttonstwins)
 
-- [InputField](https://github.com/korchemkin/spares/wiki/InputField) <sup>1.2.0</sup>
+- [InputField](https://github.com/korchemkin/spares/wiki/InputField) <sup>Updated 1.2.0</sup>
 - [SelectField](https://github.com/korchemkin/spares/wiki/SelectField)
-- [TextField](https://github.com/korchemkin/spares/wiki/TextField) <sup>1.2.0</sup>
-- [Checkbox](https://github.com/korchemkin/spares/wiki/Checkbox) <sup>1.2.0</sup>
-- [Radio](https://github.com/korchemkin/spares/wiki/Radio) <sup>1.2.0</sup>
+- [TextField](https://github.com/korchemkin/spares/wiki/TextField) <sup>Updated 1.2.0</sup>
+- [Checkbox](https://github.com/korchemkin/spares/wiki/Checkbox) <sup>Updated 1.2.0</sup>
+- [Radio](https://github.com/korchemkin/spares/wiki/Radio) <sup>Updated 1.2.0</sup>
 - [Search](https://github.com/korchemkin/spares-uikit/wiki/Search)
 - [Form](https://github.com/korchemkin/spares/wiki/Form)
 
