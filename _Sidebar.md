@@ -15,8 +15,8 @@
 - [InputField](https://github.com/korchemkin/spares/wiki/InputField) <sup>1.2.0</sup>
 - [SelectField](https://github.com/korchemkin/spares/wiki/SelectField)
 - [TextField](https://github.com/korchemkin/spares/wiki/TextField) <sup>1.2.0</sup>
-- [Checkbox](https://github.com/korchemkin/spares/wiki/Checkbox)
-- [Radio](https://github.com/korchemkin/spares/wiki/Radio)
+- [Checkbox](https://github.com/korchemkin/spares/wiki/Checkbox) <sup>1.2.0</sup>
+- [Radio](https://github.com/korchemkin/spares/wiki/Radio) <sup>1.2.0</sup>
 - [Search](https://github.com/korchemkin/spares-uikit/wiki/Search)
 - [Form](https://github.com/korchemkin/spares/wiki/Form)
 
