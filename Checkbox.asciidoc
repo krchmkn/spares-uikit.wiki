@@ -1,3 +1,5 @@
+`Updated 1.2.0`
+
 ## Demo
 
 https://korchemkin.github.io/spares-uikit/build/#Checkbox[View]
@@ -32,14 +34,15 @@ const listItems = [
 ReactDOM.render(
   <div>
 
-    <Checkbox items={listItems}
-          template={{
-            name: 'checkbox',
-            keysInItems: {
-              value: 'name',
-              text: 'address'
-            }
-          }} />
+      <Checkbox items={listItems}
+            template={{
+              name: 'checkbox',
+              keysInItems: {
+                value: 'name',
+                text: 'address'
+              }
+            }}
+            onchange={(e) => console.log('Checkbox', e.target.value)} />
 
   </div>
 , document.getElementById('root'));
@@ -58,7 +61,8 @@ Checkbox.propTypes = {
       value: React.PropTypes.string.isRequired, // key in items
       text: React.PropTypes.string.isRequired // key in items
     })
-  })
+  }),
+  onchange: React.PropTypes.func.isRequired
 };
 
 ```
