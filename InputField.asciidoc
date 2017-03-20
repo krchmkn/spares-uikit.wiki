@@ -1,3 +1,5 @@
+`Updated 1.2.0`
+
 ## Demo
 
 https://korchemkin.github.io/spares-uikit/build/#InputField[View]
@@ -17,12 +19,13 @@ import { InputField } from 'spares-uikit';
 ReactDOM.render(
   <div>
 
-    <InputField
-          label="Input field"
-          name="name"
-          placeholder="input digits"
-          pattern={/^\d+$/}
-          message="Only digits" />
+      <InputField
+            label="Input digits"
+            name="name"
+            placeholder="I'm placeholder"
+            pattern={/^\d+$/}
+            message="Only digits"
+            onchange={(valid) => console.log('InputField', valid)} />
 
   </div>
 , document.getElementById('root'));
@@ -39,6 +42,7 @@ InputField.propTypes = {
   pattern: React.PropTypes.any.isRequired,
   message: React.PropTypes.string.isRequired,
   placeholder: React.PropTypes.string,
+  onchange: React.PropTypes.func.isRequired
 }
 
 ```
