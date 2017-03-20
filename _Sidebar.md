@@ -31,9 +31,9 @@
 
 - [Table](https://github.com/korchemkin/spares/wiki/Table)
 
-- [Map](https://github.com/korchemkin/spares/wiki/Map)
+- [Map](https://github.com/korchemkin/spares/wiki/Map) New 1.2.0
 
-- [Toggle](https://github.com/korchemkin/spares/wiki/Toggle)
+- [Toggle](https://github.com/korchemkin/spares/wiki/Toggle) New 1.2.0
 
 ## License
 
