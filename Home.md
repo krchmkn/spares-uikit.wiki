@@ -12,4 +12,4 @@
 
 ### Release notes
 
-See what's new in [Spares-uikit v1.2.4](https://github.com/korchemkin/spares-uikit/releases/tag/1.2.4)
+See what's new in [Spares-uikit](https://github.com/korchemkin/spares-uikit/releases/latest)
