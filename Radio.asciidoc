@@ -1,3 +1,5 @@
+`Updated 1.2.0`
+
 ## Demo
 
 https://korchemkin.github.io/spares-uikit/build/#Radio[View]
@@ -33,14 +35,15 @@ const listItems = [
 ReactDOM.render(
   <div>
 
-    <Radio items={listItems}
-          template={{
-            name: 'test',
-            keysInItems: {
-              value: 'name',
-              text: 'address'
-            }
-          }} />
+      <Radio items={listItems}
+            template={{
+              name: 'test',
+              keysInItems: {
+                value: 'name',
+                text: 'address'
+              }
+            }}
+            onchange={(e) => console.log('Radio', e.target.value)} />
 
   </div>
 , document.getElementById('root'));
@@ -59,7 +62,8 @@ Radio.propTypes = {
       value: React.PropTypes.string.isRequired, // key in items
       text: React.PropTypes.string.isRequired // key in items
     })
-  })
+  }),
+  onchange: React.PropTypes.func.isRequired
 };
 
 
