@@ -33,7 +33,7 @@
 
 - [Map](https://github.com/korchemkin/spares/wiki/Map) <sup>New 1.2.0</sup>
 
-- [Toggle](https://github.com/korchemkin/spares/wiki/Toggle) <sup>New 1.2.0</sup>
+- [Toggle](https://github.com/korchemkin/spares/wiki/Toggle) <sup>Updated 1.2.4</sup>
 
 ## License
 
