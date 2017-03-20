@@ -12,7 +12,7 @@
 - [Button](https://github.com/korchemkin/spares/wiki/button)
 - [ButtonsTwins](https://github.com/korchemkin/spares/wiki/buttonstwins)
 
-- [InputField](https://github.com/korchemkin/spares/wiki/InputField)
+- [InputField](https://github.com/korchemkin/spares/wiki/InputField) <sup>1.2.0</sup>
 - [SelectField](https://github.com/korchemkin/spares/wiki/SelectField)
 - [TextField](https://github.com/korchemkin/spares/wiki/TextField)
 - [Checkbox](https://github.com/korchemkin/spares/wiki/Checkbox)
