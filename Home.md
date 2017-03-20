@@ -8,8 +8,8 @@
 
 ### Current version 
 
-![released 1.2.3](https://img.shields.io/badge/released-1.2.3-blue.svg)
+![released 1.2.4](https://img.shields.io/badge/released-1.2.4-blue.svg)
 
 ### Release notes
 
-See what's new in [Spares-uikit v1.2.3](https://github.com/korchemkin/spares-uikit/releases/tag/1.2.3)
+See what's new in [Spares-uikit v1.2.4](https://github.com/korchemkin/spares-uikit/releases/tag/1.2.4)
