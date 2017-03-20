@@ -1,3 +1,5 @@
+`Updated 1.2.0`
+
 ## Demo
 
 https://korchemkin.github.io/spares-uikit/build/#TextField[View]
@@ -17,12 +19,13 @@ import { TextField } from 'spares-uikit';
 ReactDOM.render(
   <div>
 
-    <TextField
-        label="Enter text"
-        name="name"
-        placeholder="Enter 150 characters"
-        char_count={150}
-        message="Enter 150 characters" />
+      <TextField
+          label="Enter text"
+          name="name"
+          placeholder="Enter 150 characters"
+          char_count={150}
+          message="Enter 150 characters"
+          onchange={(valid) => console.log('TextField', valid)} />
 
   </div>
 , document.getElementById('root'));
@@ -39,6 +42,7 @@ TextField.propTypes = {
   char_count: React.PropTypes.number,
   message: React.PropTypes.string,
   placeholder: React.PropTypes.string,
+  onchange: React.PropTypes.func.isRequired
 }
 
 ```
