@@ -1,4 +1,4 @@
-`Updated 1.2.0`
+`Updated 1.2.2`
 
 ## Demo
 
@@ -21,6 +21,7 @@ ReactDOM.render(
 
       <InputField
             label="Input digits"
+            type="text"
             name="name"
             placeholder="I'm placeholder"
             pattern={/^\d+$/}
@@ -42,7 +43,8 @@ InputField.propTypes = {
   pattern: React.PropTypes.any.isRequired,
   message: React.PropTypes.string.isRequired,
   placeholder: React.PropTypes.string,
-  onchange: React.PropTypes.func.isRequired
+  onchange: React.PropTypes.func,
+  type: React.PropTypes.string.isRequired
 }
 
 ```
