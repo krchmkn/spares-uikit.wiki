@@ -8,7 +8,7 @@
 
 ### Current version 
 
-![released 1.2.4](https://img.shields.io/badge/released-1.2.4-blue.svg)
+[![npm version](https://badge.fury.io/js/spares-uikit.svg)](https://badge.fury.io/js/spares-uikit)
 
 ### Release notes
 
