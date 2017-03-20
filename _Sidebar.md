@@ -18,7 +18,6 @@
 - [Checkbox](https://github.com/korchemkin/spares/wiki/Checkbox) <sup>Updated 1.2.0</sup>
 - [Radio](https://github.com/korchemkin/spares/wiki/Radio) <sup>Updated 1.2.0</sup>
 - [Search](https://github.com/korchemkin/spares-uikit/wiki/Search)
-- [Form](https://github.com/korchemkin/spares/wiki/Form)
 
 - [Dropdown](https://github.com/korchemkin/spares/wiki/Dropdown)
 - [Accordion](https://github.com/korchemkin/spares-uikit/wiki/Accordion)
