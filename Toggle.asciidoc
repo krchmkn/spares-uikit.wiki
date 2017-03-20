@@ -1,3 +1,5 @@
+`Updated 1.2.4`
+
 ## Demo
 
 https://korchemkin.github.io/spares-uikit/build/#Toggle[View]
@@ -17,13 +19,11 @@ import { Toggle } from 'spares-uikit';
 ReactDOM.render(
   <div>
 
-      <Toggle name="toggle1"
-              label="toggle label 1"
+      <Toggle label="toggle label 1"
               checked
               onchange={(checked) => { console.log('toggle 1', checked) }}/>
 
-      <Toggle name="toggle2"
-              label="toggle label 2"
+      <Toggle label="toggle label 2"
               onchange={(checked) => { console.log('toggle 2', checked) }} />
 
   </div>
@@ -36,7 +36,6 @@ ReactDOM.render(
 ```jsx
 
 Toggle.propTypes = {
-  name: React.PropTypes.string.isRequired,
   label: React.PropTypes.string.isRequired,
   checked: React.PropTypes.bool,
   onchange: React.PropTypes.func.isRequired
