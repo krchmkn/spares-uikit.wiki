@@ -4,7 +4,9 @@
 
 ### Installation
 
-`npm install spares-uikit --save`
+```sh
+npm install spares-uikit --save
+```
 
 ### Current version 
 
