@@ -1,4 +1,4 @@
-`Updated 1.2.0`
+`Updated 1.2.2`
 
 ## Demo
 
@@ -42,7 +42,7 @@ TextField.propTypes = {
   char_count: React.PropTypes.number,
   message: React.PropTypes.string,
   placeholder: React.PropTypes.string,
-  onchange: React.PropTypes.func.isRequired
+  onchange: React.PropTypes.func
 }
 
 ```
