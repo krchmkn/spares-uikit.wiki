@@ -12,11 +12,11 @@
 - [Button](https://github.com/korchemkin/spares/wiki/button)
 - [ButtonsTwins](https://github.com/korchemkin/spares/wiki/buttonstwins)
 
-- [InputField](https://github.com/korchemkin/spares/wiki/InputField) <sup>Updated 1.2.2</sup>
+- [InputField](https://github.com/korchemkin/spares/wiki/InputField)
 - [SelectField](https://github.com/korchemkin/spares/wiki/SelectField)
-- [TextField](https://github.com/korchemkin/spares/wiki/TextField) <sup>Updated 1.2.2</sup>
-- [Checkbox](https://github.com/korchemkin/spares/wiki/Checkbox) <sup>Updated 1.2.0</sup>
-- [Radio](https://github.com/korchemkin/spares/wiki/Radio) <sup>Updated 1.2.0</sup>
+- [TextField](https://github.com/korchemkin/spares/wiki/TextField)
+- [Checkbox](https://github.com/korchemkin/spares/wiki/Checkbox)
+- [Radio](https://github.com/korchemkin/spares/wiki/Radio)
 - [Search](https://github.com/korchemkin/spares-uikit/wiki/Search)
 
 - [Dropdown](https://github.com/korchemkin/spares/wiki/Dropdown)
@@ -31,9 +31,9 @@
 
 - [Table](https://github.com/korchemkin/spares/wiki/Table)
 
-- [Map](https://github.com/korchemkin/spares/wiki/Map) <sup>New 1.2.0</sup>
+- [Map](https://github.com/korchemkin/spares/wiki/Map)
 
-- [Toggle](https://github.com/korchemkin/spares/wiki/Toggle) <sup>Updated 1.2.4</sup>
+- [Toggle](https://github.com/korchemkin/spares/wiki/Toggle)
 
 ## License
 
