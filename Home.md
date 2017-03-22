@@ -10,7 +10,7 @@ npm install spares-uikit --save
 
 ### Current version 
 
-[![npm version](https://badge.fury.io/js/spares-uikit.svg)](https://badge.fury.io/js/spares-uikit)
+[![npm version](https://badge.fury.io/js/spares-uikit.svg?22-03)](https://badge.fury.io/js/spares-uikit?22-03)
 
 ### Release notes
 
