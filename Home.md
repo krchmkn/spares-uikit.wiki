@@ -1,6 +1,7 @@
-![spares-uikit](https://cdn.rawgit.com/korchemkin/spares-uikit/17dc1653/logo/spares-uikit-logo.svg)
-
-[React](https://facebook.github.io/react/) uikit components with responsive design.
+<p align="center">
+   <img alt="spares-uikit" src="https://cdn.rawgit.com/korchemkin/spares-uikit/17dc1653/logo/spares-uikit-logo.svg">
+   <br><span>React uikit components with responsive design.</span>
+</p>
 
 ### Installation
 
