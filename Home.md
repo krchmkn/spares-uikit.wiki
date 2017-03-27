@@ -1,4 +1,4 @@
-<p align="center">
+<p>
    <img alt="spares-uikit" src="https://cdn.rawgit.com/korchemkin/spares-uikit/17dc1653/logo/spares-uikit-logo.svg">
    <br><span>React uikit components with responsive design.</span>
 </p>
