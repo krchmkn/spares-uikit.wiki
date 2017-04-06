@@ -17,24 +17,26 @@ import { Modal } from 'spares-uikit';
 ReactDOM.render(
   <div>
 
-          <Modal header="Modal" closeIcon="icon ion-close">
+      <Modal header="Modal" closeIcon="icon ion-close">
+        {/* this.props.children[0] */}
+        <div>
+          <Button>Open modal</Button>
+        </div>
 
-            <div>
-              <Button>Open modal</Button>
-            </div>
+        {/* this.props.children[1] */}
+        <div>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+          sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
+          address: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit
+        </div>
 
-            <div>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-              sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
-              address: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit
-            </div>
+        {/* this.props.children[2] */}
+        <div>
+          <Button>Cancel</Button>
+          <Button color="primary" onclick={ () => alert('ok') }>Ok</Button>
+        </div>
 
-            <div>
-              <Button>Cancel</Button>
-              <Button color="primary" onclick={ () => alert('ok') }>Ok</Button>
-            </div>
-
-          </Modal>
+      </Modal>
 
   </div>
 , document.getElementById('root'));
