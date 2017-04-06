@@ -19,7 +19,7 @@ ReactDOM.render(
 
     <Modal header="Modal" 
             buttonText="Оpen мodal"
-            closeIcon="icon ion-close" />
+            closeIcon="icon ion-close">
       <div>
         <p>Modal</p>
       </div>
