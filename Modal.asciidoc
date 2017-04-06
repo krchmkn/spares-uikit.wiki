@@ -2,7 +2,7 @@
 
 https://korchemkin.github.io/spares-uikit/build/#Modal[View]
 
-## Usage
+## Usage v1.3.0
 
 ```jsx
 
@@ -17,13 +17,24 @@ import { Modal } from 'spares-uikit';
 ReactDOM.render(
   <div>
 
-    <Modal header="Modal" 
-            buttonText="Оpen мodal"
-            closeIcon="icon ion-close">
-      <div>
-        <p>Modal</p>
-      </div>
-    </Modal>
+          <Modal header="Modal" closeIcon="icon ion-close">
+
+            <div>
+              <Button>Open modal</Button>
+            </div>
+
+            <div>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+              sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
+              address: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit
+            </div>
+
+            <div>
+              <Button>Cancel</Button>
+              <Button color="primary" onclick={ () => alert('ok') }>Ok</Button>
+            </div>
+
+          </Modal>
 
   </div>
 , document.getElementById('root'));
@@ -38,8 +49,8 @@ For use `<Modal closeIcon="" />` you need plug in icon font to index.html. In ex
 
 Modal.propTypes = {
   header: React.PropTypes.string.isRequired,
-  buttonText: React.PropTypes.string.isRequired,
-  closeIcon: React.PropTypes.string
+  closeIcon: React.PropTypes.string,
+  children: React.PropTypes.arrayOf(React.PropTypes.element).isRequired
 }
 
 ```
