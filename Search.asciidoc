@@ -19,7 +19,7 @@ import { Search } from 'spares-uikit';
 ReactDOM.render(
   <div>
 
-    <form onSubmit={() => alert('Search submit')}>
+    <form onSubmit={(event) => alert(event.target.search.value)}>
       <Search placeholder="Search"
               buttonIcon="icon ion-search" />
     </form>
