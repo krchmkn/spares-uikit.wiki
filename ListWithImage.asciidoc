@@ -17,7 +17,7 @@ import { ListWithImage } from 'spares-uikit';
 const listWithImageItems = [
   {
     name: 'Item1',
-    pageLink: '/pagelink',
+    page_link: '/pagelink/1',
     image: 'image href',
     description: 'Lorem ipsum1',
     label1: 'text1',
@@ -25,7 +25,7 @@ const listWithImageItems = [
   },
   {
     name: 'Item2',
-    pageLink: '/pagelink',
+    page_link: '/pagelink/2',
     image: 'image href',
     description: 'Lorem ipsum2',
     label1: 'text3',
@@ -38,7 +38,7 @@ ReactDOM.render(
 
     <ListWithImage items={listWithImageItems} template={{
       header: 'name',
-      pageLink: 'pagelink',
+      pageLink: 'page_link',
       image: 'image',
       description: 'description',
       labels: [
