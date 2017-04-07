@@ -42,10 +42,10 @@ ReactDOM.render(
       image: 'image',
       description: 'description',
       labels: [
-        {label: 'first line', key: 'label1'},
-        {label: 'second line', key: 'label2'},
-        {label: 'first line1', key: 'label1'},
-        {label: 'second line2', key: 'label2'}
+         {label: 'first line', key: 'label1', icon: 'icon ion-ios-person-outline'},
+         {label: 'second line', key: 'label2', icon: 'icon ion-android-list'},
+         {label: 'first line1', key: 'label1', icon: 'icon ion-ios-location'},
+         {label: 'second line2', key: 'label2', icon: 'icon ion-ios-person-outline'}
       ]
     }}/>
 
