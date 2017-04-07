@@ -33,10 +33,13 @@ ReactDOM.render(
   <div>
 
     <List items={listItems} template={[
-      [ {label: 'name', key: 'name'}, {label: 'name1', key: 'name'} ],
-      [ {label: 'description', key: 'description'} ],
-      [ {label: 'address', key: 'address'} ]
-    ]}/>
+      [
+        {label: 'name', key: 'name', icon: 'icon ion-ios-person-outline'},
+        {label: 'name1', key: 'name', icon: 'icon ion-ios-person-outline'}
+      ],
+      [ {label: 'description', key: 'description', icon: 'icon ion-android-list'} ],
+      [ {label: 'address', key: 'address', icon: 'icon ion-ios-location'} ]
+    ]} />
 
   </div>
 , document.getElementById('root'));
