@@ -54,6 +54,6 @@ ReactDOM.render(
 
 ```jsx
 Map.propTypes = {
-  whenMounted: React.PropTypes.func.isRequired
+  whenMounted: PropTypes.func.isRequired
 }
 ```

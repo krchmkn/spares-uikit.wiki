@@ -34,8 +34,8 @@ ReactDOM.render(
 ```jsx
 
 Search.propTypes = {
-  placeholder: React.PropTypes.string.isRequired,
-  buttonIcon: React.PropTypes.string.isRequired
+  placeholder: PropTypes.string.isRequired,
+  buttonIcon: PropTypes.string.isRequired
 }
 
 ```

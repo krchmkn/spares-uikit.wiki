@@ -41,15 +41,15 @@ ReactDOM.render(
 ```jsx
 
 SelectField.propTypes = {
-  items: React.PropTypes.arrayOf(
-    React.PropTypes.shape({
-      value: React.PropTypes.any.isRequired,
-      text: React.PropTypes.any.isRequired
+  items: PropTypes.arrayOf(
+    PropTypes.shape({
+      value: PropTypes.any.isRequired,
+      text: PropTypes.any.isRequired
     })
   ),
-  label: React.PropTypes.string.isRequired,
-  onchange: React.PropTypes.func.isRequired,
-  name: React.PropTypes.string.isRequired
+  label: PropTypes.string.isRequired,
+  onchange: PropTypes.func.isRequired,
+  name: PropTypes.string.isRequired
 };
 
 ```

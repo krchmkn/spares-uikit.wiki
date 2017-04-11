@@ -50,9 +50,9 @@ For use `<Modal closeIcon="" />` you need plug in icon font to index.html. In ex
 ```jsx
 
 Modal.propTypes = {
-  header: React.PropTypes.string.isRequired,
-  closeIcon: React.PropTypes.string,
-  children: React.PropTypes.arrayOf(React.PropTypes.element).isRequired
+  header: PropTypes.string.isRequired,
+  closeIcon: PropTypes.string,
+  children: PropTypes.arrayOf(PropTypes.element).isRequired
 }
 
 ```

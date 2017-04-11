@@ -51,12 +51,12 @@ ReactDOM.render(
 ```jsx
 
 List.propTypes = {
-  items: React.PropTypes.arrayOf(React.PropTypes.object).isRequired,
-  template: React.PropTypes.arrayOf(
-    React.PropTypes.arrayOf(
-      React.PropTypes.shape({
-        label: React.PropTypes.string.isRequired,
-        key: React.PropTypes.string.isRequired // key in items
+  items: PropTypes.arrayOf(PropTypes.object).isRequired,
+  template: PropTypes.arrayOf(
+    PropTypes.arrayOf(
+      PropTypes.shape({
+        label: PropTypes.string.isRequired,
+        key: PropTypes.string.isRequired // key in items
       })
     )
   )

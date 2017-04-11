@@ -36,9 +36,9 @@ ReactDOM.render(
 ```jsx
 
 Toggle.propTypes = {
-  label: React.PropTypes.string.isRequired,
-  checked: React.PropTypes.bool,
-  onchange: React.PropTypes.func.isRequired
+  label: PropTypes.string.isRequired,
+  checked: PropTypes.bool,
+  onchange: PropTypes.func.isRequired
 };
 
 ```

@@ -62,11 +62,11 @@ For use `<Button icon="" />` you need plug in icon font to index.html. In exampl
 ```jsx
 
 Button.propTypes = {
-  color: React.PropTypes.string,
-  submit: React.PropTypes.bool,
-  onclick: React.PropTypes.func,
-  disabled: React.PropTypes.bool,
-  icon: React.PropTypes.string
+  color: PropTypes.string,
+  submit: PropTypes.bool,
+  onclick: PropTypes.func,
+  disabled: PropTypes.bool,
+  icon: PropTypes.string
 }
 
 ```

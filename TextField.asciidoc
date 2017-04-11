@@ -37,12 +37,12 @@ ReactDOM.render(
 ```jsx
 
 TextField.propTypes = {
-  label: React.PropTypes.string.isRequired,
-  name: React.PropTypes.string.isRequired,
-  char_count: React.PropTypes.number,
-  message: React.PropTypes.string,
-  placeholder: React.PropTypes.string,
-  onchange: React.PropTypes.func
+  label: PropTypes.string.isRequired,
+  name: PropTypes.string.isRequired,
+  char_count: PropTypes.number,
+  message: PropTypes.string,
+  placeholder: PropTypes.string,
+  onchange: PropTypes.func
 }
 
 ```
