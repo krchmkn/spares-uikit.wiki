@@ -11,8 +11,8 @@ https://korchemkin.github.io/spares-uikit/build/#Dropdown[View]
 import React from 'react';
 import ReactDOM from 'react-dom';
 
-// import Spares uikit Dropdown
-import { Dropdown } from 'spares-uikit';
+// import Spares uikit Dropdown and Button
+import { Button, Dropdown } from 'spares-uikit';
 
 const testFunc = function (name) {
   console.log(name);
