@@ -35,7 +35,7 @@ ReactDOM.render(
 ```jsx
 
 Block.propTypes = {
-  flex: React.PropTypes.bool
+  flex: PropTypes.bool
 }
 
 ```
