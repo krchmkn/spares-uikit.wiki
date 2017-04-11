@@ -2,7 +2,7 @@
 
 https://korchemkin.github.io/spares-uikit/build/#Modal[View]
 
-## Usage v1.3.0
+## Usage
 
 ```jsx
 
