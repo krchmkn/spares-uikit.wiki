@@ -1,5 +1,3 @@
-`Updated 1.2.2`
-
 ## Demo
 
 https://korchemkin.github.io/spares-uikit/build/#TextField[View]
