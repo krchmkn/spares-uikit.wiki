@@ -14,10 +14,10 @@ google maps example
         function initMap() {
           var map = new google.maps.Map(document.getElementById('spares-map'), {
           zoom: 17,
-                  center: {lat: ..., lng: ...}
+                  center: {lat: 55.751244, lng:  37.61842}
           });
           var marker = new google.maps.Marker({
-          position: {lat: ..., lng: ...},
+          position: {lat: 55.751244, lng: 37.61842},
             map: map
           });
         }
