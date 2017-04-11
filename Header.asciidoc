@@ -35,9 +35,9 @@ ReactDOM.render(
 ```jsx
 
 Header.propTypes = {
-  center: React.PropTypes.bool,
-  medium: React.PropTypes.bool,
-  small: React.PropTypes.bool
+  center: PropTypes.bool,
+  medium: PropTypes.bool,
+  small: PropTypes.bool
 };
 
 
