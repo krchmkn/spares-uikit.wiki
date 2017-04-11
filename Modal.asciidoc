@@ -11,8 +11,8 @@ https://korchemkin.github.io/spares-uikit/build/#Modal[View]
 import React from 'react';
 import ReactDOM from 'react-dom';
 
-// import Spares uikit Modal
-import { Modal } from 'spares-uikit';
+// import Spares uikit Modal and Button
+import { Modal, Button } from 'spares-uikit';
 
 ReactDOM.render(
   <div>
