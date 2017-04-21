@@ -6,6 +6,8 @@ https://korchemkin.github.io/spares-uikit/build/#Accordion[View]
 
 For use `<Accordion icons="" />` you need plug in icon font to index.html. In example used http://ionicons.com/[ionicons], you can use any other.
 
+New in **v1.3.5**: You can use markdown in Accordion body.
+
 ```jsx
 
 // example index.js
@@ -19,12 +21,12 @@ import { Accordion } from 'spares-uikit';
 const listItems = [{
     id: 1,
     name: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit',
-    description: 'Lorem ipsum dolor sit amet.',
+    description: '**Lorem** ipsum dolor sit amet, <br> consectetur adipiscing elit,\n sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
     address: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit'
   }, {
     id: 2,
     name: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit',
-    description: 'Lorem ipsum dolor sit amet.',
+    description: '_Lorem ipsum_ dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
     address: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit'
 }];
 
